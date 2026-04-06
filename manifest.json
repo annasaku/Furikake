@@ -1,0 +1,36 @@
+{
+  "name": "Furikake",
+  "description": "Japanese JLPT kanji reading assistant",
+  "version": "1.0",
+  "manifest_version": 3,
+  "icons": {
+    "128": "images/furikake128.png"
+  },
+  "action": {
+    "default_icon": "images/furikake128.png",
+    "default_popup": "popup/popup.html"
+  },
+  "background": {
+      "service_worker": "background.js"
+  },
+  "permissions": [
+    "activeTab",
+    "tabs",
+    "scripting",
+    "storage", 
+    "unlimitedStorage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "web_accessible_resources": [
+      {
+          "resources": [ 
+            "furiganaDict.json", 
+            "jlptKanjiMap.js", 
+            "content.js"
+          ],
+          "matches": ["<all_urls>"]
+      }
+  ]
+}
