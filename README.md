@@ -23,7 +23,7 @@ Furikake is a browser extension designed to assist Japanese language learners by
 ## Usage
 
 1. Navigate to a webpage with Japanese text. *(Note: Not all websites allow the use of this extension.)*
-2. Choose a JLPT level on the popup interface. This will show all readings for kanji above the chosen level. For example, choosing N3 will show readings for all N3, N4, and N5 kanji.
+2. Choose a JLPT level on the popup interface. This will show all readings for kanji above the chosen level. For example, choosing N3 will show readings for all N2 and N1 kanji.
 3. Furikake will add furigana to kanji where possible.
 4. Click “Turn Off” on the popup interface to remove furigana.
 
